@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style><![CDATA[
+      .title { font: 700 28px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 14px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #334155; }
+      .coltitle { font: 700 22px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #0f172a; }
+      .box { fill: #ffffff; stroke: #0f172a; stroke-width: 2; rx: 14; }
+      .boxlight { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; rx: 14; }
+      .label { font: 600 15px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #0f172a; }
+      .small { font: 500 13px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #334155; }
+      .arrow { stroke: #0f172a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .note { font: 500 12px "Avenir Next", "Helvetica Neue", Arial, sans-serif; fill: #475569; }
+    ]]></style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" fill="#eef2ff"/>
+  <text x="60" y="60" class="title">Screen Time Permission Flow: iOS vs Android</text>
+  <text x="60" y="86" class="subtitle">High-level, developer-facing view of how permission and data access differ.</text>
+
+  <!-- Column headers -->
+  <text x="140" y="140" class="coltitle">iOS (Screen Time APIs)</text>
+  <text x="740" y="140" class="coltitle">Android (Usage Stats)</text>
+
+  <!-- iOS column -->
+  <rect x="80" y="170" width="420" height="90" class="box"/>
+  <text x="100" y="205" class="label">App enables Family Controls capability</text>
+  <text x="100" y="228" class="small">Entitlement: com.apple.developer.family-controls</text>
+
+  <rect x="80" y="290" width="420" height="90" class="boxlight"/>
+  <text x="100" y="325" class="label">Authorization via FamilyControls</text>
+  <text x="100" y="348" class="small">Individual authorization (iOS 16+) or child authorization</text>
+
+  <rect x="80" y="410" width="420" height="110" class="box"/>
+  <text x="100" y="445" class="label">DeviceActivityReport Extension</text>
+  <text x="100" y="468" class="small">System provides usage data to the report extension</text>
+  <text x="100" y="490" class="small">Main app hosts the report view</text>
+
+  <rect x="80" y="550" width="420" height="110" class="boxlight"/>
+  <text x="100" y="585" class="label">DeviceActivityMonitor / ManagedSettings</text>
+  <text x="100" y="608" class="small">Schedule callbacks + apply shields/limits</text>
+
+  <!-- iOS arrows -->
+  <path d="M290 260 L290 290" class="arrow"/>
+  <path d="M290 380 L290 410" class="arrow"/>
+  <path d="M290 520 L290 550" class="arrow"/>
+
+  <!-- Android column -->
+  <rect x="700" y="170" width="420" height="90" class="box"/>
+  <text x="720" y="205" class="label">Declare PACKAGE_USAGE_STATS</text>
+  <text x="720" y="228" class="small">Special access permission in manifest</text>
+
+  <rect x="700" y="290" width="420" height="90" class="boxlight"/>
+  <text x="720" y="325" class="label">User grants Usage Access in Settings</text>
+  <text x="720" y="348" class="small">Via ACTION_USAGE_ACCESS_SETTINGS</text>
+
+  <rect x="700" y="410" width="420" height="110" class="box"/>
+  <text x="720" y="445" class="label">Main app queries UsageStatsManager</text>
+  <text x="720" y="468" class="small">queryUsageStats / queryEvents / queryEventStats</text>
+
+  <rect x="700" y="550" width="420" height="110" class="boxlight"/>
+  <text x="720" y="585" class="label">App handles UI + logic directly</text>
+  <text x="720" y="608" class="small">No mandatory report extension boundary</text>
+
+  <!-- Android arrows -->
+  <path d="M910 260 L910 290" class="arrow"/>
+  <path d="M910 380 L910 410" class="arrow"/>
+  <path d="M910 520 L910 550" class="arrow"/>
+
+  <!-- Footer notes -->
+  <text x="60" y="690" class="note">Key difference: iOS routes usage data through Screen Time extensions and entitlement-gated authorization; Android grants special access and allows direct querying from the app.</text>
+</svg>

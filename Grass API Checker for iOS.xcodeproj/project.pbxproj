@@ -6,11 +6,150 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8C5493F92F54B71C00750FEC /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5493F82F54B71C00750FEC /* ManagedSettings.framework */; };
+		8C5493FB2F54B71C00750FEC /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5493FA2F54B71C00750FEC /* ManagedSettingsUI.framework */; };
+		8C5494032F54B71C00750FEC /* shield extension test.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8C5493F62F54B71C00750FEC /* shield extension test.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C54940E2F54B94600750FEC /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5493F82F54B71C00750FEC /* ManagedSettings.framework */; };
+		8C5494162F54B94600750FEC /* shield action extension test.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8C54940D2F54B94600750FEC /* shield action extension test.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C5494212F54BCD100750FEC /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5494202F54BCD100750FEC /* DeviceActivity.framework */; };
+		8C5494292F54BCD100750FEC /* shield DAM extension test.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8C54941F2F54BCD100750FEC /* shield DAM extension test.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C9AF6512F5CAD95003664F0 /* device-activity-report-extension-test.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = 8C9AF6452F5CAD95003664F0 /* device-activity-report-extension-test.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C5494012F54B71C00750FEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CE76FE22F4A6E87003CED19 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C5493F52F54B71C00750FEC;
+			remoteInfo = "shield extension test";
+		};
+		8C5494142F54B94600750FEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CE76FE22F4A6E87003CED19 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C54940C2F54B94600750FEC;
+			remoteInfo = "shield action extension test";
+		};
+		8C5494272F54BCD100750FEC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CE76FE22F4A6E87003CED19 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C54941E2F54BCD100750FEC;
+			remoteInfo = "shield DAM extension test";
+		};
+		8C9AF64F2F5CAD95003664F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CE76FE22F4A6E87003CED19 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C9AF6442F5CAD95003664F0;
+			remoteInfo = "device-activity-report-extension-test";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8C5494082F54B71C00750FEC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8C5494292F54BCD100750FEC /* shield DAM extension test.appex in Embed Foundation Extensions */,
+				8C5494162F54B94600750FEC /* shield action extension test.appex in Embed Foundation Extensions */,
+				8C5494032F54B71C00750FEC /* shield extension test.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C9AF6522F5CAD95003664F0 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				8C9AF6512F5CAD95003664F0 /* device-activity-report-extension-test.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		8C5493F62F54B71C00750FEC /* shield extension test.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "shield extension test.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C5493F82F54B71C00750FEC /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		8C5493FA2F54B71C00750FEC /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		8C54940D2F54B94600750FEC /* shield action extension test.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "shield action extension test.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C54941F2F54BCD100750FEC /* shield DAM extension test.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "shield DAM extension test.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C5494202F54BCD100750FEC /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		8C9AF6452F5CAD95003664F0 /* device-activity-report-extension-test.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = "device-activity-report-extension-test.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8CE76FEA2F4A6E87003CED19 /* Grass API Checker for iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Grass API Checker for iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8C5494042F54B71C00750FEC /* Exceptions for "shield extension test" folder in "shield extension test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8C5493F52F54B71C00750FEC /* shield extension test */;
+		};
+		8C5494172F54B94600750FEC /* Exceptions for "shield action extension test" folder in "shield action extension test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8C54940C2F54B94600750FEC /* shield action extension test */;
+		};
+		8C54942A2F54BCD100750FEC /* Exceptions for "shield DAM extension test" folder in "shield DAM extension test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8C54941E2F54BCD100750FEC /* shield DAM extension test */;
+		};
+		8C9AF6552F5CAD95003664F0 /* Exceptions for "device-activity-report-extension-test" folder in "device-activity-report-extension-test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8C9AF6442F5CAD95003664F0 /* device-activity-report-extension-test */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		8C5493FC2F54B71C00750FEC /* shield extension test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8C5494042F54B71C00750FEC /* Exceptions for "shield extension test" folder in "shield extension test" target */,
+			);
+			path = "shield extension test";
+			sourceTree = "<group>";
+		};
+		8C54940F2F54B94600750FEC /* shield action extension test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8C5494172F54B94600750FEC /* Exceptions for "shield action extension test" folder in "shield action extension test" target */,
+			);
+			path = "shield action extension test";
+			sourceTree = "<group>";
+		};
+		8C5494222F54BCD100750FEC /* shield DAM extension test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8C54942A2F54BCD100750FEC /* Exceptions for "shield DAM extension test" folder in "shield DAM extension test" target */,
+			);
+			path = "shield DAM extension test";
+			sourceTree = "<group>";
+		};
+		8C9AF6462F5CAD95003664F0 /* device-activity-report-extension-test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8C9AF6552F5CAD95003664F0 /* Exceptions for "device-activity-report-extension-test" folder in "device-activity-report-extension-test" target */,
+			);
+			path = "device-activity-report-extension-test";
+			sourceTree = "<group>";
+		};
 		8CE76FEC2F4A6E87003CED19 /* Grass API Checker for iOS */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Grass API Checker for iOS";
@@ -19,6 +158,38 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		8C5493F32F54B71C00750FEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C5493F92F54B71C00750FEC /* ManagedSettings.framework in Frameworks */,
+				8C5493FB2F54B71C00750FEC /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C54940A2F54B94600750FEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C54940E2F54B94600750FEC /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C54941C2F54BCD100750FEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C5494212F54BCD100750FEC /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C9AF6422F5CAD95003664F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8CE76FE72F4A6E87003CED19 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,10 +200,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8C5493F72F54B71C00750FEC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8C5493F82F54B71C00750FEC /* ManagedSettings.framework */,
+				8C5493FA2F54B71C00750FEC /* ManagedSettingsUI.framework */,
+				8C5494202F54BCD100750FEC /* DeviceActivity.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		8CE76FE12F4A6E87003CED19 = {
 			isa = PBXGroup;
 			children = (
 				8CE76FEC2F4A6E87003CED19 /* Grass API Checker for iOS */,
+				8C5493FC2F54B71C00750FEC /* shield extension test */,
+				8C54940F2F54B94600750FEC /* shield action extension test */,
+				8C5494222F54BCD100750FEC /* shield DAM extension test */,
+				8C9AF6462F5CAD95003664F0 /* device-activity-report-extension-test */,
+				8C5493F72F54B71C00750FEC /* Frameworks */,
 				8CE76FEB2F4A6E87003CED19 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +227,10 @@
 			isa = PBXGroup;
 			children = (
 				8CE76FEA2F4A6E87003CED19 /* Grass API Checker for iOS.app */,
+				8C5493F62F54B71C00750FEC /* shield extension test.appex */,
+				8C54940D2F54B94600750FEC /* shield action extension test.appex */,
+				8C54941F2F54BCD100750FEC /* shield DAM extension test.appex */,
+				8C9AF6452F5CAD95003664F0 /* device-activity-report-extension-test.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +238,94 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		8C5493F52F54B71C00750FEC /* shield extension test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C5494052F54B71C00750FEC /* Build configuration list for PBXNativeTarget "shield extension test" */;
+			buildPhases = (
+				8C5493F22F54B71C00750FEC /* Sources */,
+				8C5493F32F54B71C00750FEC /* Frameworks */,
+				8C5493F42F54B71C00750FEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8C5493FC2F54B71C00750FEC /* shield extension test */,
+			);
+			name = "shield extension test";
+			packageProductDependencies = (
+			);
+			productName = "shield extension test";
+			productReference = 8C5493F62F54B71C00750FEC /* shield extension test.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8C54940C2F54B94600750FEC /* shield action extension test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C5494182F54B94600750FEC /* Build configuration list for PBXNativeTarget "shield action extension test" */;
+			buildPhases = (
+				8C5494092F54B94600750FEC /* Sources */,
+				8C54940A2F54B94600750FEC /* Frameworks */,
+				8C54940B2F54B94600750FEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8C54940F2F54B94600750FEC /* shield action extension test */,
+			);
+			name = "shield action extension test";
+			packageProductDependencies = (
+			);
+			productName = "shield action extension test";
+			productReference = 8C54940D2F54B94600750FEC /* shield action extension test.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8C54941E2F54BCD100750FEC /* shield DAM extension test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C54942B2F54BCD100750FEC /* Build configuration list for PBXNativeTarget "shield DAM extension test" */;
+			buildPhases = (
+				8C54941B2F54BCD100750FEC /* Sources */,
+				8C54941C2F54BCD100750FEC /* Frameworks */,
+				8C54941D2F54BCD100750FEC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8C5494222F54BCD100750FEC /* shield DAM extension test */,
+			);
+			name = "shield DAM extension test";
+			packageProductDependencies = (
+			);
+			productName = "shield DAM extension test";
+			productReference = 8C54941F2F54BCD100750FEC /* shield DAM extension test.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8C9AF6442F5CAD95003664F0 /* device-activity-report-extension-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C9AF6562F5CAD95003664F0 /* Build configuration list for PBXNativeTarget "device-activity-report-extension-test" */;
+			buildPhases = (
+				8C9AF6412F5CAD95003664F0 /* Sources */,
+				8C9AF6422F5CAD95003664F0 /* Frameworks */,
+				8C9AF6432F5CAD95003664F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8C9AF6462F5CAD95003664F0 /* device-activity-report-extension-test */,
+			);
+			name = "device-activity-report-extension-test";
+			packageProductDependencies = (
+			);
+			productName = "device-activity-report-extension-test";
+			productReference = 8C9AF6452F5CAD95003664F0 /* device-activity-report-extension-test.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
 		8CE76FE92F4A6E87003CED19 /* Grass API Checker for iOS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8CE76FF52F4A6E88003CED19 /* Build configuration list for PBXNativeTarget "Grass API Checker for iOS" */;
@@ -55,10 +333,16 @@
 				8CE76FE62F4A6E87003CED19 /* Sources */,
 				8CE76FE72F4A6E87003CED19 /* Frameworks */,
 				8CE76FE82F4A6E87003CED19 /* Resources */,
+				8C5494082F54B71C00750FEC /* Embed Foundation Extensions */,
+				8C9AF6522F5CAD95003664F0 /* Embed ExtensionKit Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				8C5494022F54B71C00750FEC /* PBXTargetDependency */,
+				8C5494152F54B94600750FEC /* PBXTargetDependency */,
+				8C5494282F54BCD100750FEC /* PBXTargetDependency */,
+				8C9AF6502F5CAD95003664F0 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				8CE76FEC2F4A6E87003CED19 /* Grass API Checker for iOS */,
@@ -80,6 +364,18 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
+					8C5493F52F54B71C00750FEC = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					8C54940C2F54B94600750FEC = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					8C54941E2F54BCD100750FEC = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					8C9AF6442F5CAD95003664F0 = {
+						CreatedOnToolsVersion = 26.2;
+					};
 					8CE76FE92F4A6E87003CED19 = {
 						CreatedOnToolsVersion = 26.2;
 					};
@@ -100,11 +396,43 @@
 			projectRoot = "";
 			targets = (
 				8CE76FE92F4A6E87003CED19 /* Grass API Checker for iOS */,
+				8C5493F52F54B71C00750FEC /* shield extension test */,
+				8C54940C2F54B94600750FEC /* shield action extension test */,
+				8C54941E2F54BCD100750FEC /* shield DAM extension test */,
+				8C9AF6442F5CAD95003664F0 /* device-activity-report-extension-test */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		8C5493F42F54B71C00750FEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C54940B2F54B94600750FEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C54941D2F54BCD100750FEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C9AF6432F5CAD95003664F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8CE76FE82F4A6E87003CED19 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +443,34 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		8C5493F22F54B71C00750FEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C5494092F54B94600750FEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C54941B2F54BCD100750FEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C9AF6412F5CAD95003664F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8CE76FE62F4A6E87003CED19 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +480,270 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		8C5494022F54B71C00750FEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C5493F52F54B71C00750FEC /* shield extension test */;
+			targetProxy = 8C5494012F54B71C00750FEC /* PBXContainerItemProxy */;
+		};
+		8C5494152F54B94600750FEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C54940C2F54B94600750FEC /* shield action extension test */;
+			targetProxy = 8C5494142F54B94600750FEC /* PBXContainerItemProxy */;
+		};
+		8C5494282F54BCD100750FEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C54941E2F54BCD100750FEC /* shield DAM extension test */;
+			targetProxy = 8C5494272F54BCD100750FEC /* PBXContainerItemProxy */;
+		};
+		8C9AF6502F5CAD95003664F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C9AF6442F5CAD95003664F0 /* device-activity-report-extension-test */;
+			targetProxy = 8C9AF64F2F5CAD95003664F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		8C5494062F54B71C00750FEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield extension test/shield_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C5494072F54B71C00750FEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield extension test/shield_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8C5494192F54B94600750FEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield action extension test/shield_action_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield action extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield action extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-action-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C54941A2F54B94600750FEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield action extension test/shield_action_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield action extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield action extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-action-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8C54942C2F54BCD100750FEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield DAM extension test/shield_DAM_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield DAM extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield DAM extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-DAM-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C54942D2F54BCD100750FEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "shield DAM extension test/shield_DAM_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "shield DAM extension test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "shield DAM extension test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.shield-DAM-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8C9AF6532F5CAD95003664F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "device-activity-report-extension-test/device_activity_report_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "device-activity-report-extension-test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "device-activity-report-extension-test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.device-activity-report-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C9AF6542F5CAD95003664F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "device-activity-report-extension-test/device_activity_report_extension_test.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "device-activity-report-extension-test/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "device-activity-report-extension-test";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS.device-activity-report-extension-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		8CE76FF32F4A6E88003CED19 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -249,8 +868,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Grass API Checker for iOS/Grass API Checker for iOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -265,6 +887,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -280,8 +903,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Grass API Checker for iOS/Grass API Checker for iOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9Q7Z4GH4J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -296,6 +922,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Perozzi.Grass-API-Checker-for-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -309,6 +936,42 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		8C5494052F54B71C00750FEC /* Build configuration list for PBXNativeTarget "shield extension test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C5494062F54B71C00750FEC /* Debug */,
+				8C5494072F54B71C00750FEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C5494182F54B94600750FEC /* Build configuration list for PBXNativeTarget "shield action extension test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C5494192F54B94600750FEC /* Debug */,
+				8C54941A2F54B94600750FEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C54942B2F54BCD100750FEC /* Build configuration list for PBXNativeTarget "shield DAM extension test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C54942C2F54BCD100750FEC /* Debug */,
+				8C54942D2F54BCD100750FEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C9AF6562F5CAD95003664F0 /* Build configuration list for PBXNativeTarget "device-activity-report-extension-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C9AF6532F5CAD95003664F0 /* Debug */,
+				8C9AF6542F5CAD95003664F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		8CE76FE52F4A6E87003CED19 /* Build configuration list for PBXProject "Grass API Checker for iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
